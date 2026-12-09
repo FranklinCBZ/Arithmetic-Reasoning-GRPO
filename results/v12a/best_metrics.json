@@ -1,0 +1,15 @@
+{
+  "best_step": 110,
+  "best_accuracy": 0.95,
+  "prompt_mode": "reasoning",
+  "max_new_tokens": 128,
+  "metrics": {
+    "samples": 300,
+    "valid_rate": 1.0,
+    "working_rate": 0.51,
+    "all": 0.95,
+    "easy": 0.99,
+    "medium": 1.0,
+    "hard": 0.86
+  }
+}

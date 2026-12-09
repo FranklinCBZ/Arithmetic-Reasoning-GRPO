@@ -1,0 +1,27 @@
+{
+  "adapter": "experiments\\v9_mixed_grpo\\best_adapter",
+  "data": "train.csv",
+  "validation": "validation.csv",
+  "output": "experiments\\v12a_foil_sft",
+  "steps": 150,
+  "lr": 3e-06,
+  "batch": 8,
+  "grad_accum": 2,
+  "eval_batch": 16,
+  "eval_every": 10,
+  "patience": 5,
+  "max_length": 384,
+  "easy_weight": 1,
+  "medium_weight": 1,
+  "hard_weight": 2,
+  "prepare_only": false,
+  "seed": 42,
+  "method": "Terse FOIL scratchpad SFT",
+  "trainable_parameters": 946176,
+  "training_prompt": "foil",
+  "validation_prompts": [
+    "reasoning",
+    "foil"
+  ],
+  "inference_uses_trace_generator": false
+}

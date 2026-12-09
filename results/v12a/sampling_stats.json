@@ -1,0 +1,16 @@
+{
+  "original_questions": 1800,
+  "weighted_entries": 2400,
+  "difficulty_counts": {
+    "hard": 1200,
+    "medium": 600,
+    "easy": 600
+  },
+  "training_prompt": "foil",
+  "mean_target_tokens": 40.16777777777778,
+  "max_target_tokens": 99,
+  "min_target_tokens": 15,
+  "weighted_mean_target_tokens": 45.58833333333333,
+  "overlength_count": 0,
+  "overlength_examples": []
+}

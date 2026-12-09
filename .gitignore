@@ -1,0 +1,57 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+casual_env/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+*.pem
+*.key
+
+# Hugging Face and model caches
+.cache/
+huggingface/
+wandb/
+runs/
+
+# Original experiment outputs
+experiments/
+
+# Large training files
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+optimizer.pt
+scheduler.pt
+rng_state.pth
+
+# Allow selected LoRA adapter weights
+!checkpoints/v12a_best_adapter/adapter_model.safetensors
+
+# Dataset files (unless redistribution is permitted)
+/train.csv
+/validation.csv
+/test.csv
+/sample_submission.csv
+
+# Temporary files
+*.tmp
+*.log
+*.zip

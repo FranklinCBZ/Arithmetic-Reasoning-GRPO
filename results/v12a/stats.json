@@ -1,0 +1,29 @@
+{
+  "method": "Terse FOIL scratchpad SFT",
+  "initial_adapter": "experiments\\v9_mixed_grpo\\best_adapter",
+  "trainable_parameters": 946176,
+  "requested_steps": 150,
+  "completed_steps": 150,
+  "learning_rate": 3e-06,
+  "best_accuracy": 0.95,
+  "best_step": 110,
+  "best_prompt": "reasoning",
+  "best_metrics": {
+    "samples": 300,
+    "valid_rate": 1.0,
+    "working_rate": 0.51,
+    "all": 0.95,
+    "easy": 0.99,
+    "medium": 1.0,
+    "hard": 0.86
+  },
+  "best_by_prompt": {
+    "reasoning": 0.95,
+    "foil": 0.5666666666666667
+  },
+  "best_trained_foil": 0.5666666666666667,
+  "best_trained_foil_step": 10,
+  "seconds_including_validation": 807.0620000001509,
+  "peak_allocated_gib": 4.251124382019043,
+  "seed": 42
+}
